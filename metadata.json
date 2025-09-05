@@ -1,0 +1,5 @@
+{
+  "name": "Py2APK Converter",
+  "description": "An AI-powered tool to convert Python code into Android (Kotlin + XML) source code. Please note this app generates source code, not a compilable APK file.",
+  "requestFramePermissions": []
+}
